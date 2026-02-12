@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ระบบชุมนุม โรงเรียนหัวหิน</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <h1>ระบบชุมนุม โรงเรียนหัวหิน</h1>
+        <div id="sessionInfo"></div>
+      </header>
+
+      <main id="app"></main>
+    </div>
+
+    <template id="loginTemplate">
+      <section class="card auth-card">
+        <h2>เข้าสู่ระบบ</h2>
+        <p class="sub">กรุณาใช้งานด้วยบัญชีที่โรงเรียนกำหนด</p>
+        <form id="loginForm" class="stack">
+          <label>
+            ชื่อผู้ใช้
+            <input name="username" required />
+          </label>
+          <label>
+            รหัสผ่าน
+            <input type="password" name="password" required />
+          </label>
+          <button type="submit">เข้าสู่ระบบ</button>
+        </form>
+        <div class="hint">
+          <strong>บัญชีตัวอย่าง:</strong><br />
+          ผู้ดูแลหลัก: admin / admin1234<br />
+          แอดมินชุมนุม: teacher.robotics / teacher1234<br />
+          นักเรียน: student1 / student1234
+        </div>
+      </section>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
